@@ -1,11 +1,9 @@
-# Installation Guide
-
-## Prerequisites
+# Prerequisites
 
 - git [download](https://git-scm.com/)
 - dotnet v5.0+ [download](https://dotnet.microsoft.com/)
 
-## Installation
+# Installation
 
 1. Install telegram-bot-boilerplate [manually](#manual-installation) or via [installation master](#using-installation-master).
 
@@ -25,7 +23,7 @@
     dotnet run --project Source
     ```
 
-### Using Installation Master
+## Using Installation Master
 
 1. Create a bot in [@BotFather](https://t.me/BotFather) and obtain the bot token.
 
@@ -41,7 +39,7 @@
     python Scripts/setup.py
     ```
 
-### Manual Installation
+## Manual Installation
 
 1. Create a bot in [@BotFather](https://t.me/BotFather) and obtain the bot token.
 
